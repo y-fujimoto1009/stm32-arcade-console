@@ -1,0 +1,229 @@
+(footprint "Tactile_12mm_LEFT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "SW1"
+		(at 0 -8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7a9fb5f4-c2da-4ae1-aafd-791c8bc25476")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LEFT"
+		(at 0 8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b4e2381-f502-431e-aa8a-ea95c4180a5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "963ea9bf-b65f-48ca-b77e-08d3093729cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "12 mm tactile switch; diagonal electrical pads avoid the internally common-row short; other two plated holes are solder support; assembly label LEFT"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "019ba903-754a-41bc-bcba-5bea3859e72a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.5 -5.5)
+		(end 5.5 -5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "559df94d-d6d7-4ee7-9bfe-decfa83f4360")
+	)
+	(fp_line
+		(start -5.5 -4.5)
+		(end -5.5 -5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0d9e0d81-1856-419c-9a9b-1ba68785ffae")
+	)
+	(fp_line
+		(start -5.5 0.5)
+		(end -5.5 -0.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b17f7341-949f-42b6-a186-9b02aa5bc8c4")
+	)
+	(fp_line
+		(start -5.5 5.5)
+		(end -5.5 4.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ad083c1d-5086-4afe-89aa-7b43f23e5573")
+	)
+	(fp_line
+		(start 5.5 -5.5)
+		(end 5.5 -4.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ce285642-4068-452a-a9ef-9ed83f8970db")
+	)
+	(fp_line
+		(start 5.5 -0.5)
+		(end 5.5 0.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7a172bd6-e5b1-4656-9f66-ef42be4cef98")
+	)
+	(fp_line
+		(start 5.5 4.5)
+		(end 5.5 5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1ca999af-d58b-410e-a724-190dbabae697")
+	)
+	(fp_line
+		(start 5.5 5.5)
+		(end -5.5 5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "17a37fcc-79c3-4a92-900b-fd80f269438e")
+	)
+	(fp_rect
+		(start -6 -6)
+		(end 6 6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9954051f-c507-416d-9d8a-42687a50dd72")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.5 0)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2ca2f0ec-47e7-4975-9fab-018df5273e77")
+	)
+	(fp_text user "LEFT"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "8b32bbfe-d589-4af0-8127-4249962d08e2")
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.25)
+				(bold yes)
+			)
+		)
+		(render_cache "LEFT" 0
+			(polygon
+				(pts
+					(xy -3.775578 0.9545) (xy -3.775578 -1.328486) (xy -3.310442 -1.328486) (xy -3.310442 0.56801)
+					(xy -2.154062 0.56801) (xy -2.154062 0.9545)
+				)
+			)
+			(polygon
+				(pts
+					(xy -1.821923 0.9545) (xy -1.821923 -1.355451) (xy -0.114036 -1.355451) (xy -0.114036 -0.968961)
+					(xy -1.356927 -0.968961) (xy -1.356927 -0.456637) (xy -0.200547 -0.456637) (xy -0.200547 -0.070147)
+					(xy -1.356927 -0.070147) (xy -1.356927 0.56801) (xy -0.070079 0.56801) (xy -0.070079 0.9545)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.327084 0.9545) (xy 0.327084 -1.355451) (xy 1.906187 -1.355451) (xy 1.906187 -0.968961) (xy 0.79222 -0.968961)
+					(xy 0.79222 -0.411696) (xy 1.75381 -0.411696) (xy 1.75381 -0.025206) (xy 0.79222 -0.025206) (xy 0.79222 0.9545)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.808652 0.9545) (xy 2.808652 -0.968961) (xy 2.125132 -0.968961) (xy 2.125132 -1.355451) (xy 3.955623 -1.355451)
+					(xy 3.955623 -0.968961) (xy 3.273648 -0.968961) (xy 3.273648 0.9545)
+				)
+			)
+		)
+	)
+	(pad "" thru_hole circle
+		(at -6.25 2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3785d31f-09fa-4269-9784-96d422b863c1")
+	)
+	(pad "" thru_hole circle
+		(at 6.25 -2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "272dacf7-0286-489c-a8ba-58ba0e6b5f78")
+	)
+	(pad "1" thru_hole circle
+		(at -6.25 -2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0c36d31e-f625-420b-ba35-30544b31aa2b")
+	)
+	(pad "2" thru_hole circle
+		(at 6.25 2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6137a249-e5f8-467a-8845-2a85cfa597cf")
+	)
+	(embedded_fonts no)
+)

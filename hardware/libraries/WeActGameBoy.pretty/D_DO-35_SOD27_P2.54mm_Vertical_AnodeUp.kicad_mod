@@ -1,0 +1,173 @@
+(footprint "D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Diode, DO-35_SOD27 series, Axial, Vertical, pin pitch=2.54mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
+	(tags "Diode DO-35_SOD27 series Axial Vertical pin pitch 2.54mm  length 4mm diameter 2mm")
+	(property "Reference" "REF**"
+		(at 1.27 -2.326371 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7560010f-936d-4af6-99aa-e12354589f99")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp"
+		(at 1.27 3.215371 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcf0c578-94e6-4da2-9c4b-fb48b4eab1be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d652252-9db1-4753-8718-235ab698e8ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "51fe4b84-f134-49a0-8632-a467bd68f297")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.25 -1.25)
+		(end 3.59 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7b55ed58-aee9-4b88-bdc2-f6e0bcb9f0cb")
+	)
+	(fp_line
+		(start 0 0)
+		(end 2.54 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "adcc2e41-0240-4268-ac58-bc25ca664f39")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7a57aa0a-9f48-4ac3-ada3-ff7ffb3dfef3")
+	)
+	(fp_text user "1N4148"
+		(at 2.5 5.3 270)
+		(layer "F.SilkS")
+		(uuid "9ceb682c-773d-4498-a11d-12f31f6eb591")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "K"
+		(at 0 -2 270)
+		(layer "F.SilkS")
+		(uuid "a0ff488c-54b5-4179-9a42-269fd3c9e7fc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "D2"
+		(at 0.3 5.3 270)
+		(layer "F.SilkS")
+		(uuid "b7e58422-29ec-4a3a-8ea9-ea84fe64667a")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "A"
+		(at 2.54 -2 270)
+		(layer "F.SilkS")
+		(uuid "dff4b997-6abd-43cf-998b-840452197713")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "A"
+		(at 2.54 -2 0)
+		(layer "F.Fab")
+		(uuid "04e2cb9c-7b44-42f0-a8be-cf81e7843ce4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.27 -2.326371 0)
+		(layer "F.Fab")
+		(uuid "901eb04b-686d-4da8-b2f7-848fc9d08d49")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15625)
+		(uuid "45643538-259a-4e3c-ac19-0ba53fffa836")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "97b641c6-860c-4473-83dd-d7baabf8cf05")
+	)
+	(embedded_fonts no)
+)

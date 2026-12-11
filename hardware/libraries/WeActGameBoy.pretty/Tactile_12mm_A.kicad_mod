@@ -1,0 +1,211 @@
+(footprint "Tactile_12mm_A"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "SW5"
+		(at 0 -8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "49a97079-ea33-443c-836f-59f48f11b81a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "A"
+		(at 0 8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abe01e3d-a35b-495d-9222-de5a9e7f985c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd0c4dbd-13b9-4112-b021-6c5a6afc69be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "12 mm tactile switch; diagonal electrical pads avoid the internally common-row short; other two plated holes are solder support; assembly label A"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1f70b3f-8ede-4bec-b7a3-020cd83550bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.5 -5.5)
+		(end 5.5 -5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "313d38b4-88c0-4535-9efb-2696ba08ff61")
+	)
+	(fp_line
+		(start -5.5 -4.5)
+		(end -5.5 -5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cdb49513-c333-48ec-9a14-3ff97cefe871")
+	)
+	(fp_line
+		(start -5.5 0.5)
+		(end -5.5 -0.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d535cf9c-a6ed-4453-8c2e-af7507ac9441")
+	)
+	(fp_line
+		(start -5.5 5.5)
+		(end -5.5 4.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cb667680-67fe-4257-91a8-d811d61a8515")
+	)
+	(fp_line
+		(start 5.5 -5.5)
+		(end 5.5 -4.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4a9963b9-df3b-40d8-a51a-b117e027234b")
+	)
+	(fp_line
+		(start 5.5 -0.5)
+		(end 5.5 0.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "37f7f75c-f1e7-4280-ba4f-9e0cac99b72b")
+	)
+	(fp_line
+		(start 5.5 4.5)
+		(end 5.5 5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4b54722b-476b-4dea-94a8-1d41d7aa4ac3")
+	)
+	(fp_line
+		(start 5.5 5.5)
+		(end -5.5 5.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e6a7ac67-3059-4bf7-8771-341e280bc0c9")
+	)
+	(fp_rect
+		(start -6 -6)
+		(end 6 6)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ed016c9d-7070-4508-93e3-ec87ac627de9")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.5 0)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "94009647-6ce6-43e8-aa5b-86ee9607e560")
+	)
+	(fp_text user "A"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "ae56460f-ff3b-450d-9fa4-4c7cd04a395c")
+		(effects
+			(font
+				(face "Arial")
+				(size 3.2 3.2)
+				(thickness 0.25)
+				(bold yes)
+			)
+		)
+		(render_cache "A" 0
+			(polygon
+				(pts
+					(xy 1.599302 1.328) (xy 0.895297 1.328) (xy 0.615492 0.602696) (xy -0.665317 0.602696) (xy -0.92988 1.328)
+					(xy -1.616301 1.328) (xy -1.125771 0.064971) (xy -0.466405 0.064971) (xy 0.407983 0.064971) (xy -0.033607 -1.135531)
+					(xy -0.466405 0.064971) (xy -1.125771 0.064971) (xy -0.368122 -1.885845) (xy 0.316148 -1.885845)
+				)
+			)
+		)
+	)
+	(pad "" thru_hole circle
+		(at -6.25 2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3f9c807d-bf90-408a-9126-879a337aa150")
+	)
+	(pad "" thru_hole circle
+		(at 6.25 -2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ef947a77-b1e2-49db-80a2-72bc9abde261")
+	)
+	(pad "1" thru_hole circle
+		(at -6.25 -2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f053a6e0-ce1e-4a41-95da-a3b594df9f8e")
+	)
+	(pad "2" thru_hole circle
+		(at 6.25 2.54)
+		(size 3.2004 3.2004)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "118009fc-8c1f-453a-a359-289500b4fce5")
+	)
+	(embedded_fonts no)
+)

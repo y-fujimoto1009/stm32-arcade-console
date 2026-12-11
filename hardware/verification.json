@@ -1,0 +1,20 @@
+{
+  "schematicNetlistEqual": true,
+  "libraryMatches": true,
+  "DRC": 0,
+  "ERC": 0,
+  "unconnected": 0,
+  "mechanicalTabPad_mm": [
+    1.8,
+    2.6
+  ],
+  "finishedSlot_mm": [
+    1,
+    1.8
+  ],
+  "annularRing_mm": 0.4,
+  "tabsElectricallyIsolated": true,
+  "noComponentPositionChanged": true,
+  "actualFitUnverified": true,
+  "releaseReady": false
+}

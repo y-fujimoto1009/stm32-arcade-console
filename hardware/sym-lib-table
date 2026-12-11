@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "WeActGameBoy")(type "KiCad")(uri "${KIPRJMOD}/libraries/WeActGameBoy.kicad_sym")(options "")(descr "Project-local WeAct GameBoy symbols"))
+)
