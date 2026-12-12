@@ -22,7 +22,7 @@
 ## MakeCode Arcadeからゲームを入れる
 
 1. [MakeCode Arcade](https://arcade.makecode.com/) でゲームを開く。
-2. `ダウンロード` を押し、STM32F4系のArcade本体（例: Meowbit）を選ぶ。
+2. `ダウンロード` を押し、**Arcade F4（STM32F4）**を選ぶ。
 3. ダウンロードされたゲームの `.uf2` を `ARCADE-F4` ドライブへコピーする。
 4. コピー後は自動的に再起動してゲームが始まる。
 
